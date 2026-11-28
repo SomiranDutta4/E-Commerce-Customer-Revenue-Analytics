@@ -370,19 +370,3 @@ RetailPulse/
 | [`pngs/`](pngs/) | All exported visualizations and schema diagrams used throughout this repository |
 
 ---
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see [`LICENSE`](LICENSE) for details.
-
-The underlying dataset is the [UCI Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail), used here for educational and portfolio purposes.
-
----
-
-## 👤 Author
-
-**Sahaj K.**
-
-Built as a portfolio project demonstrating an end-to-end analytics workflow — from raw, messy data through a governed relational model to business-ready insight and a strategic recommendation deck.
-
-</div>
